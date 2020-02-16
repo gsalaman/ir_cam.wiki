@@ -14,3 +14,6 @@ Since our display is 64x64, we can use a technique called "Bicubic Interpolation
 
 ## RGB Display
 After applying the transformation, we'll use the RGB Matrix library to send the 64x64 image to the matrix.  The Pi talks to the display via a 16-pin "Hub75" ribbon cable.  Why the two extra chips on the daughter board rather than just connecting directly?  The Pi's GPIO signals are 3.3v, but the RGB matrix expects 5v.  Those chips convert the 3.3v Pi signals to the 5v signals the Matrix expects.
+
+## Color Control
+In order to map "temperature" to color, we have two bounds:  a cold bound, and a hot bound.
