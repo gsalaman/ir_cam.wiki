@@ -17,3 +17,15 @@ After applying the transformation, we'll use the RGB Matrix library to send the 
 
 ## Color Control
 In order to map "temperature" to color, we have two bounds:  a cold bound, and a hot bound.
+* Pixels at or below the cold bound are mapped to blue
+* Pixels at or above the hot bound are mapped to red
+* Anything in between is interpolated, going through the yellow/green scale (rather than purple)
+
+The display has picked some default values, but here are some notes on adjusting the cold and hot bounds.  Color is mapped as follows:
+* Raising the low bound raises the temperature at which pixels are considered to be blue.  Think of this as making your background "more blue"
+* Lowering the low bound lowers the temperature at which pixels are considered to be blue.  Think of this as making your background "more green"
+* Raising the high bound raises the temperature at which pixels are considered red.  Think of this as making your subject "more green"
+* Lowering the high bound lowers the temperature at which pixels are considered red.  Think of this as making your subject "more red"
+* Your color "dynamic range" is the space between the cold bound and the hot bound.  A bigger space here shows more pixel variation, while a smaller space shows less.
+
+We use the MQTT protocol over WiFi to set these bounds.  You can see a breakdown of the protocol in the readme here, or you can just use the web application here to adjust the bounds.
