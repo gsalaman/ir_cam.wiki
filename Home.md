@@ -1,5 +1,4 @@
 # Overview
-![Slide2](https://user-images.githubusercontent.com/43499190/74607421-107a7a00-5096-11ea-8325-29533f2b5cce.jpg)
 ![Slide3](https://user-images.githubusercontent.com/43499190/105525596-89b71f80-5c9e-11eb-83c9-36dd5eb5200b.jpg)
 
 The heart of this project is the Raspberry Pi.  It uses I2C to talk to the camera sensor, periodically grabbing temperature data from it.  It then uses an image transformation and sends display pixels to the RGB matrix.
