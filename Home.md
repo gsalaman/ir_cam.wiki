@@ -28,4 +28,4 @@ The display has picked some default values, but here are some notes on adjusting
 * Lowering the high bound lowers the temperature at which pixels are considered red.  Think of this as making your subject "more red"
 * Your color "dynamic range" is the space between the cold bound and the hot bound.  A bigger space here shows more pixel variation, while a smaller space shows less.
 
-We use the MQTT protocol over WiFi to set these bounds.  You can see a breakdown of the protocol in the readme [here](https://github.com/gsalaman/ir_cam/blob/master/README.md), or you can just use the web application here to adjust the bounds.
+We use the MQTT protocol over WiFi to set these bounds.  You can see a breakdown of the protocol in the readme [here](https://github.com/gsalaman/ir_cam/blob/master/README.md), or, if you are on Dawson's network, you can use the web application [here](http://ut02liblv.dawsonschool.org/) to adjust the bounds.
